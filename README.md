@@ -580,3 +580,9 @@ $ echo "Привет, мир! Привет!!!" | py -m src.lab03.text_stats
 Файл: src/07.py
 
 ![задание 7](images/lab01/image7.png)
+
+
+## Лабораторные работы 8–9
+
+- [ЛР8 — Запись Student и сериализация](src/lab08/README.md)
+- [ЛР9 — CRUD и CLI на CSV](src/lab09/README.md)
