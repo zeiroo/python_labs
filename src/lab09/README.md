@@ -58,4 +58,10 @@ fio,birthdate,group,gpa
 Петрова Анна Сергеевна,2006-12-03,БИВТ-26-6-2,4.8
 ```
 
-![Вывод команд, включая ошибку GPA](../../images/lab09/run.png)
+## Скриншоты
+
+![Добавление и сортировка по GPA](../../images/lab09/run.png)
+
+![Поиск, обновление и удаление](../../images/lab09/find_update_remove.png)
+
+![Статистика группы и ошибка при GPA 7](../../images/lab09/stats_errors.png)
